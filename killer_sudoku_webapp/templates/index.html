@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Killer Sudoku</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Killer Sudoku</h1>
+
+      <div class="controls">
+        <button id="newBtn" type="button">New puzzle</button>
+        <button id="modeBtn" type="button" aria-pressed="false">Mode: Value</button>
+        <button id="hintBtn" type="button" disabled>Hint</button>
+        <button id="checkBtn" type="button" disabled>Check</button>
+        <span id="status" class="status"></span>
+      </div>
+
+      <div id="board" class="board" aria-label="Killer Sudoku board"></div>
+
+      <p class="hint">
+        Enter digits 1–9. “Check” compares against the generated solution.
+      </p>
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
